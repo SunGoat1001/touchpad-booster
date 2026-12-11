@@ -1,3 +1,4 @@
 obj/
-dist/
+dist/*
+!dist/TouchpadBooster.exe
 
